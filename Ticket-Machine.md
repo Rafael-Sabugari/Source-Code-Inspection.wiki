@@ -1,6 +1,6 @@
 Atividade do projeto Ticket Machine da matéria `CC8550 - Simulação e Teste de Software`
 
-### Participantes
+### Integrantes
 
 |   |   |
 |---|---|
