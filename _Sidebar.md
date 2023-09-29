@@ -1,5 +1,5 @@
 
-# [💵 _Ticket Machine_](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki/Ticket-Machine)
+# [💵 _Ticket Machine_](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki)
 
 1. ⚙️ Engenharia de Requisitos
 
