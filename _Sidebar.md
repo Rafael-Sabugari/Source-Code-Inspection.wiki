@@ -1,8 +1,6 @@
 
 # [_Ticket Machine_](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki/Ticket-Machine)
 
-***
-
 1. Engenharia de Requisitos
 
 > 1.1 [Requisitos](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki/Requisitos)
