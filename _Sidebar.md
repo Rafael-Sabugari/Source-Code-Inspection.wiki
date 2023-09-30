@@ -3,7 +3,7 @@
 
 1. ⚙️ Engenharia de Requisitos
 
-> 1.1 [📝 Requisitos](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki/Requisitos)
+> 1.1 [📝 Requisitos](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki/%F0%9F%93%9D-Requisitos)
 
 > 1.2 [👥 Catálogo dos Atores](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki/Cat%C3%A1logo-dos-Atores)
 
